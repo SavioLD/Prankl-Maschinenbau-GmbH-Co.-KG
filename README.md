@@ -268,7 +268,8 @@ node creatives/fachkraeftekompass/build.mjs --check   # + Safe-Zone-Vorschau der
 
 **Achtung:** Die Karriereseite ist weiterhin klar als Prankl gebrandet – wer klickt, sieht
 dort das Unternehmen. Die Werbetexte in `creatives/werbetexte.md` nennen Prankl – für diese Anzeigen gibt es
-eigene, anonyme Texte in `creatives/fachkraeftekompass/werbetexte.md` (Link ohne `?stelle=…`).
+eigene, anonyme Texte in `creatives/fachkraeftekompass/werbetexte.md` – je Stelle drei Varianten,
+verlinkt mit `?stelle=schweisser` bzw. `?stelle=abkantpresse`.
 
 ## Noch zu prüfen
 
