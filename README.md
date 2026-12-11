@@ -267,8 +267,8 @@ node creatives/fachkraeftekompass/build.mjs --check   # + Safe-Zone-Vorschau der
 - Bewusst **nicht** drin: Teilzeit und Start 6–8 Uhr (so abgestimmt)
 
 **Achtung:** Die Karriereseite ist weiterhin klar als Prankl gebrandet – wer klickt, sieht
-dort das Unternehmen. Die Werbetexte in `creatives/werbetexte.md` nennen Prankl und passen
-daher nicht zu diesen Anzeigen.
+dort das Unternehmen. Die Werbetexte in `creatives/werbetexte.md` nennen Prankl – für diese Anzeigen gibt es
+eigene, anonyme Texte in `creatives/fachkraeftekompass/werbetexte.md` (Link ohne `?stelle=…`).
 
 ## Noch zu prüfen
 
