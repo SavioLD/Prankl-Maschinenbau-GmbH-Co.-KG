@@ -14,6 +14,7 @@ Bewerbungsformular, FAQ, Footer.
 - `index.html` – die komplette Seite (self-contained, kein Build-Schritt nötig)
 - `bilder/` – Logo und Fotos, übernommen von prankl-maschinenbau.de
 - `creatives/` – Meta-Ads-Creatives, Facebook-Profil- und Titelbild, Werbetexte
+- `telefon-checkliste.md` – Spickzettel fürs Erstgespräch am Telefon
 - `.nojekyll` – sorgt dafür, dass GitHub Pages die Dateien 1:1 ausliefert
 
 ## Live schalten (GitHub Pages)
@@ -234,8 +235,10 @@ node creatives/build.mjs
   Dalex-Punktschweißmaschine. Ein echtes Foto vom Schweißplatz wäre deutlich
   stärker – einfach in `bilder/` legen und in `HERO_IMG` (index.html) und
   `foto:` (creatives/build.mjs) eintragen.
-- **Arbeitszeitmodell** (Vollzeit/Schicht) und **Befristung** sind nicht
-  bekannt und deshalb nirgends behauptet. Wenn bekannt, als Tag in `JOBS` ergänzen.
+- **Arbeitszeit:** laut Kunde Vollzeit oder Teilzeit, Arbeitsbeginn flexibel
+  zwischen 6 und 8 Uhr – für **beide** Stellen übernommen (Tags, Benefits,
+  FAQ, JobPosting `employmentType`). **Befristung** ist nicht bekannt und
+  deshalb nirgends behauptet.
 - **Schwelle „gute Schweißerfahrung“** ist mit „mindestens 1 Jahr regelmäßige
   Praxis“ angesetzt – bei Bedarf verschärfen (siehe Vorfilterung).
 - Das Analytics-Snippet am Seitenende (`analytics.laendle-digital.com`,
