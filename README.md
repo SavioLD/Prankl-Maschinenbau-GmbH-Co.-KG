@@ -14,6 +14,7 @@ Bewerbungsformular, FAQ, Footer.
 - `index.html` – die komplette Seite (self-contained, kein Build-Schritt nötig)
 - `bilder/` – Logo und Fotos, übernommen von prankl-maschinenbau.de
 - `creatives/` – Meta-Ads-Creatives, Facebook-Profil- und Titelbild, Werbetexte
+- `creatives/fachkraeftekompass/` – Meta-Creatives mit Absender Fachkräfte Kompass (anonym)
 - `telefon-checkliste.md` – Spickzettel fürs Erstgespräch am Telefon
 - `.nojekyll` – sorgt dafür, dass GitHub Pages die Dateien 1:1 ausliefert
 
@@ -228,6 +229,46 @@ node creatives/build.mjs
 - Texte und Fotos stehen oben im Skript in `STELLEN` und `MOTIVE`,
   Formate in `FORMATE` (ein 1:1-Format ist als Kommentar vorbereitet).
 - Werbetexte (3 Varianten, mit jedem Creative kombinierbar): `creatives/werbetexte.md`.
+
+## Creatives mit Absender Fachkräfte Kompass (`creatives/fachkraeftekompass/`)
+
+Zweiter Creative-Satz im Stil von **Fachkräfte Kompass**
+([der-fachkraefte-kompass.com](https://www.der-fachkraefte-kompass.com/)) – wie bei
+Hofner Hebetechnik und BB Zerspanungstechnik. Die Anzeigen laufen **anonym** unter
+Fachkräfte Kompass: kein Prankl-Logo, kein Firmenname, Ort nur „Raum Chiemsee“. Das
+Skript bricht ab, sobald „Prankl“, „Rimsting“, „Greimharting“ oder „Amada“ im Text steht.
+
+```bash
+node creatives/fachkraeftekompass/build.mjs           # alle 18 Creatives
+node creatives/fachkraeftekompass/build.mjs --check   # + Safe-Zone-Vorschau der Storys (.check/, nicht im Repo)
+```
+
+`fk-{stelle}-{motiv}-{format}.png` mit `{stelle}` = `schweisser` / `abkantpresse`:
+
+| Motiv | Fläche | Grund, sich zu bewerben |
+|-------|--------|-------------------------|
+| `gesucht` | Blau | „SCHWEISSER GESUCHT!“ / „ABKANTER GESUCHT!“ + Pills Urlaubs- & Weihnachtsgeld, Tankgutschein, Zusatzkrankenversicherung |
+| `extras` | Nachtblau | Riesige „4“ + „EXTRAS ZUM LOHN.“ + die vier Extras als Pills |
+| `profi` | Nachtblau | Schweißer: „Nicht einer von vielen. Hier bist du der Profi.“ (einziger Schweißer) · Abkantpresse: „Keine Nummer im Betrieb. Hier kennt man dich.“ |
+
+| Format | Größe | Hinweis |
+|--------|-------|---------|
+| `post-4x5` | 1080 × 1350 | Feed |
+| `story-9x16` | 1080 × 1920 | oben 250 px / unten 330 px frei (Meta-Oberfläche) |
+| `quer-1-91` | 1920 × 1005 | Text links, Foto rechts (bei `extras` gespiegelt) |
+
+- Design von der Fachkräfte-Kompass-Website: Nachtblau `#0F1B2D`, Blau `#2B59C3`,
+  Hellblau `#7FA2F0`, Schrift Plus Jakarta Sans, Bahn-Kreise, Foto mit versetzter
+  Kontur, Karte „Neuer Treffer“, Benefit-Pills
+- Logo: `logo-fachkraefte-kompass.svg` (Original, unverändert aus dem Hofner-Satz)
+- Fotos: unverändert von prankl-maschinenbau.de (`bilder/`) – nur Maschinen, keine Personen
+- Jede Anzeige nennt die Voraussetzung („Gute Schweißerfahrung vorausgesetzt“ bzw.
+  „Erfahrung im Kanten und Messen vorausgesetzt“) – Qualität vor Menge
+- Bewusst **nicht** drin: Teilzeit und Start 6–8 Uhr (so abgestimmt)
+
+**Achtung:** Die Karriereseite ist weiterhin klar als Prankl gebrandet – wer klickt, sieht
+dort das Unternehmen. Die Werbetexte in `creatives/werbetexte.md` nennen Prankl und passen
+daher nicht zu diesen Anzeigen.
 
 ## Noch zu prüfen
 
