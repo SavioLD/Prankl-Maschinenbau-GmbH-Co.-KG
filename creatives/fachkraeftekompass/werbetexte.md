@@ -2,7 +2,8 @@
 
 Passend zu den Creatives in diesem Ordner, aus Sicht von **Fachkräfte Kompass**:
 kein Firmenname, Ort nur „Raum Chiemsee“, kein „wir/unser Betrieb“ des Arbeitgebers.
-**Je Stelle drei eigene Varianten**, jede mit jedem Creative derselben Stelle
+**Je Stelle drei Varianten** – Wortlaut 1:1 aus der gemeinsamen Fassung, nur die
+jeweils andere Stelle gestrichen. Jede Variante ist mit jedem Creative derselben Stelle
 kombinierbar (keine Bezüge auf Bildinhalte). Teilzeit und Start 6–8 Uhr sind bewusst
 nicht drin.
 
@@ -23,9 +24,8 @@ VARIANTE 1
 Primärtext:
 4 Extras zusätzlich zum Lohn: Urlaubsgeld, Weihnachtsgeld, Tankgutschein und eine betriebliche Zusatzkrankenversicherung.
 
-Das bekommst du als Schweißer (m/w/d) bei einem Familienbetrieb in der Blechbearbeitung im Raum Chiemsee.
-
-Deine Aufgabe: Bleche schweißen im WIG- und MIG/MAG-Verfahren – nach technischer Zeichnung, von Blechteilen bis zu fertigen Baugruppen und Gehäusen.
+Das bietet ein Familienbetrieb in der Blechbearbeitung im Raum Chiemsee – für:
+🔹 Schweißer (m/w/d) – Bleche WIG und MIG/MAG schweißen
 
 Dazu: unkompliziertes Miteinander, gutes Arbeitsklima und gute Kollegen – seit 1993.
 
@@ -33,42 +33,41 @@ Wichtig: Du bringst gute Erfahrung im Schweißen mit.
 
 👉 Bewirb dich in unter 60 Sekunden – ohne Anschreiben, ohne Lebenslauf.
 Überschrift:
-Schweißer: 4 Extras zum Lohn
+4 Extras zum Lohn – Raum Chiemsee
 Beschreibung:
 Bewerbung ohne Lebenslauf
 
 VARIANTE 2
 Primärtext:
-Du schweißt WIG und MIG/MAG – und zwar richtig gut? Dann suchen wir dich.
+Schweißer mit Erfahrung? Dann ist das hier für dich.
 
-Für einen Familienbetrieb im Raum Chiemsee suchen wir einen Schweißer (m/w/d):
-🔥 Bleche schweißen im WIG- und MIG/MAG-Verfahren
-📐 Arbeiten nach technischer Zeichnung
-🔧 Blechteile zu Baugruppen und Gehäusen fügen
+Für einen Familienbetrieb im Raum Chiemsee suchen wir:
+✅ Schweißer (m/w/d) – du schweißt Bleche WIG und MIG/MAG und hast gute Schweißerfahrung
 
-Ehrlich vorab: Ohne gute Erfahrung im Schweißen passt die Stelle leider nicht.
+Ehrlich vorab: Ohne Erfahrung im Schweißen passt die Stelle leider nicht.
 
 Wenn doch: Urlaubsgeld, Weihnachtsgeld, Tankgutschein und eine betriebliche Zusatzkrankenversicherung warten auf dich.
 
 👉 Ein paar kurze Fragen, Kontaktdaten – fertig. Kein Lebenslauf nötig.
 Überschrift:
-Schweißer (m/w/d) gesucht
+Schweißer gesucht
 Beschreibung:
-Raum Chiemsee · ohne Lebenslauf
+Kurze Fragen · kein Lebenslauf
 
 VARIANTE 3
 Primärtext:
-Du bist einer von vielen Schweißern – und keiner merkt, was du eigentlich kannst?
+Du machst gute Arbeit – aber im Betrieb bist du nur eine Nummer?
 
-Hier wärst du der einzige Schweißer im Betrieb – der Profi im Haus. Du arbeitest deine Aufträge nach Absprache selbstständig ab, in einem Familienbetrieb im Raum Chiemsee: unkompliziert, gutes Arbeitsklima, gute Kollegen.
+Bei diesem Familienbetrieb im Raum Chiemsee ist das anders: unkompliziert, gutes Arbeitsklima, gute Kollegen.
+Als Schweißer (m/w/d) bist du der einzige Schweißer im Betrieb – der Profi, der seine Aufträge nach Absprache selbstständig abarbeitet.
 
 Und weil gute Arbeit mehr verdient als nur den Lohn: Urlaubsgeld, Weihnachtsgeld, Tankgutschein und eine betriebliche Zusatzkrankenversicherung.
 
-Voraussetzung: gute Schweißerfahrung – am besten in WIG und MIG/MAG.
+Voraussetzung: gute Erfahrung im Schweißen.
 
 👉 Bewirb dich in unter 60 Sekunden – ohne Lebenslauf.
 Überschrift:
-Hier bist du der Schweiß-Profi
+Hier bist du keine Nummer
 Beschreibung:
 Familienbetrieb seit 1993
 ```
@@ -80,50 +79,46 @@ VARIANTE 1
 Primärtext:
 4 Extras zusätzlich zum Lohn: Urlaubsgeld, Weihnachtsgeld, Tankgutschein und eine betriebliche Zusatzkrankenversicherung.
 
-Das bekommst du als Bediener Abkantpresse (m/w/d) bei einem Familienbetrieb in der Blechbearbeitung im Raum Chiemsee.
-
-Deine Aufgabe: Bleche nach technischer Zeichnung kanten und messen – an moderner CNC-Technik, vom Einzelteil bis zur Serie.
+Das bietet ein Familienbetrieb in der Blechbearbeitung im Raum Chiemsee – für:
+🔹 Bediener Abkantpresse (m/w/d) – Bleche kanten und messen
 
 Dazu: unkompliziertes Miteinander, gutes Arbeitsklima und gute Kollegen – seit 1993.
 
-Wichtig: Du bringst Erfahrung im Kanten und Messen von Blechen mit.
+Wichtig: Du bringst gute Erfahrung im Kanten und Messen von Blechen mit.
 
 👉 Bewirb dich in unter 60 Sekunden – ohne Anschreiben, ohne Lebenslauf.
 Überschrift:
-Abkanter: 4 Extras zum Lohn
+4 Extras zum Lohn – Raum Chiemsee
 Beschreibung:
 Bewerbung ohne Lebenslauf
 
 VARIANTE 2
 Primärtext:
-Du kantest Bleche und misst selbst nach? Dann suchen wir dich.
+Abkanter mit Erfahrung? Dann ist das hier für dich.
 
-Für einen Familienbetrieb im Raum Chiemsee suchen wir einen Bediener Abkantpresse (m/w/d):
-📐 Bleche nach technischer Zeichnung kanten – bis 3000 mm Kantlänge
-📏 Gekantete Teile messen und auf Maßhaltigkeit prüfen
-🔧 Vom Einzelteil bis zur Serie
+Für einen Familienbetrieb im Raum Chiemsee suchen wir:
+✅ Bediener Abkantpresse (m/w/d) – du kantest Bleche und misst selbst nach, gern an der CNC-Abkantpresse
 
-Erfahrung im Bedienen einer Abkantpresse – gern CNC – ist ein Plus.
-
-Ehrlich vorab: Ohne Erfahrung im Kanten und Messen von Blechen passt die Stelle leider nicht.
+Ehrlich vorab: Ohne Erfahrung im Kanten und Messen passt die Stelle leider nicht.
 
 Wenn doch: Urlaubsgeld, Weihnachtsgeld, Tankgutschein und eine betriebliche Zusatzkrankenversicherung warten auf dich.
 
 👉 Ein paar kurze Fragen, Kontaktdaten – fertig. Kein Lebenslauf nötig.
 Überschrift:
-Bediener Abkantpresse gesucht
+Abkanter gesucht
 Beschreibung:
-Raum Chiemsee · ohne Lebenslauf
+Kurze Fragen · kein Lebenslauf
 
 VARIANTE 3
 Primärtext:
-Du kantest jeden Tag sauber und genau – aber im Betrieb bist du nur eine Nummer?
+Du machst gute Arbeit – aber im Betrieb bist du nur eine Nummer?
 
-Bei diesem Familienbetrieb im Raum Chiemsee ist das anders: unkompliziert, gutes Arbeitsklima, kurze Wege und Kollegen, die dich kennen. Als Bediener Abkantpresse (m/w/d) kantest und misst du Bleche an moderner CNC-Technik.
+Bei diesem Familienbetrieb im Raum Chiemsee ist das anders: unkompliziert, gutes Arbeitsklima, gute Kollegen.
+Als Bediener Abkantpresse (m/w/d) kantest und misst du Bleche an moderner CNC-Technik.
 
 Und weil gute Arbeit mehr verdient als nur den Lohn: Urlaubsgeld, Weihnachtsgeld, Tankgutschein und eine betriebliche Zusatzkrankenversicherung.
 
-Voraussetzung: Erfahrung im Kanten und Messen von Blechen.
+Voraussetzung: gute Erfahrung im Kanten und Messen von Blechen.
 
 👉 Bewirb dich in unter 60 Sekunden – ohne Lebenslauf.
 Überschrift:
