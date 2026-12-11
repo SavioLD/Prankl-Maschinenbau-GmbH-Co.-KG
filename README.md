@@ -196,10 +196,37 @@ Stelle.
 
 | Datei | verwendet für |
 |-------|---------------|
-| `m-amada-eml.jpg` (Stanz-Laser Amada EML) | Hero allgemein, Creatives, Facebook-Titelbild |
+| `m-amada-eml.jpg` (Stanz-Laser Amada EML) | Hero allgemein, Facebook-Titelbild |
 | `m-dalex.jpg` (Dalex-Schweißmaschine) | Hero + Creatives Schweißer |
 | `m-abkantpresse.jpg` (Amada HFP 100) | Hero + Creatives Abkantpresse |
 | übrige Dateien | Reserve aus dem Website-Fundus |
+
+## Creatives & Facebook (`creatives/`)
+
+Alle Bilder entstehen aus **einem** Skript im CI der Karriereseite
+(Stahl-Anthrazit, Blau `#1269b0`, Schrift Archivo, Original-Logo in der
+Metall-Variante – unverändert eingebunden, nur skaliert):
+
+```bash
+node creatives/build.mjs
+```
+
+| Datei | Format | Inhalt |
+|-------|--------|--------|
+| `{stelle}-stelle-4x5.png` / `-9x16.png` | 1080×1350 / 1080×1920 | Stelle direkt benannt + Tätigkeit + 4 Benefits |
+| `{stelle}-check-4x5.png` / `-9x16.png` | 1080×1350 / 1080×1920 | Qualifizierer: Voraussetzungen als Checkliste |
+| `{stelle}-benefit-4x5.png` / `-9x16.png` | 1080×1350 / 1080×1920 | Die vier Extras als Headline |
+| `facebook-profilbild.png` | 1080×1080 | Logo mittig, 760 px breit – sicher im runden Beschnitt |
+| `facebook-titelbild.png` | 1640×856 | Logo, Claim und beide Stellen in der Sicherheitszone 1092×616, unten rechts frei für den Button |
+
+`{stelle}` = `schweisser` oder `abkantpresse` → 12 Ad-Creatives.
+
+- **9:16** hält oben und unten je ca. 270 px frei von Text und Logo (Story-/Reels-Oberfläche).
+- Die Headline schrumpft automatisch, falls ein Text länger wird. Passt er
+  trotzdem nicht, meldet das Skript `ACHTUNG` mit dem Dateinamen und endet mit Fehlercode.
+- Texte und Fotos stehen oben im Skript in `STELLEN` und `MOTIVE`,
+  Formate in `FORMATE` (ein 1:1-Format ist als Kommentar vorbereitet).
+- Werbetexte (3 Varianten, mit jedem Creative kombinierbar): `creatives/werbetexte.md`.
 
 ## Noch zu prüfen
 
