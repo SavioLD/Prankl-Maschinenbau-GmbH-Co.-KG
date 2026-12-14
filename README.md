@@ -271,6 +271,14 @@ dort das Unternehmen. Die Werbetexte in `creatives/werbetexte.md` nennen Prankl 
 eigene, anonyme Texte in `creatives/fachkraeftekompass/werbetexte.md` – je Stelle drei Varianten,
 verlinkt mit `?stelle=schweisser` bzw. `?stelle=abkantpresse`.
 
+**Meta-Sofortformulare** zum Reinkopieren: `creatives/fachkraeftekompass/meta-lead-formular.md`
+– je Stelle ein Formular, nur die K.-o.-Kriterien aus dem Briefing als Ja/Nein-Fragen
+(Schweißer: Erfahrung, sicher und sauber schweißen · Abkantpresse: Bleche kanten,
+selbst nachmessen), dazu der Datenschutzhinweis in Kurzfassung. Die Leads kommen über den
+Meta-Eingang des Kompass; dort wird jedes „Nein" aussortiert (gegen die K.-o.-Logik des
+Kompass getestet: nur Ja/Ja ist qualifiziert). Der interne Formularname beginnt mit
+„Prankl", damit der Kompass Firma und Stelle selbst zuordnet.
+
 ## Noch zu prüfen
 
 - **Foto Schweißer:** Auf der Website gibt es kein WIG/MIG-Motiv, nur die
